@@ -70,7 +70,7 @@ Verify a locally acquired dump in PowerShell:
 Get-FileHash .\ram_80000000.bin -Algorithm SHA256
 ```
 
-Do not commit the RAM dump, decrypted firmware partitions, Panasonic firmware update binaries, or extracted key material to this repository.
+Do not commit the RAM dump, decrypted firmware partitions or Panasonic firmware update binaries to this repository. The recovered GX7 v1.3 AES key is documented separately in [GX7_AES_KEY.md](GX7_AES_KEY.md).
 
 ## Leave service mode
 
