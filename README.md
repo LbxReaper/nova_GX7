@@ -1,10 +1,6 @@
 # NOVA GX7
 
-\<p align="center">
-&#x20; \<img src="docs/images/logo-light.svg" alt="NOVA" width="300">
-\</p>
-
-\<h3 align="center">Research and porting project for the original Panasonic Lumix DMC-GX7 (2013)\</h3>
+Research and porting project for the original Panasonic Lumix DMC-GX7 (2013)\</h3>
 
 This repository is an experimental research fork of [NOVA](https://github.com/frxncyyy/nova). Its goal is to investigate the feasibility of adapting NOVA to the **original Panasonic Lumix DMC-GX7**.
 
